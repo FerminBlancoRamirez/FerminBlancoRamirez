@@ -70,14 +70,14 @@ Desarrollador enfocado en **aplicaciones móviles y desarrollo de software**. Me
 <summary>📱 <b>Desarrollo Móvil</b></summary>
 
 - 📱 **[AppGimnasio](https://github.com/FerminBlancoRamirez/AppGimnasio):** Aplicación móvil nativa para la gestión integral y seguimiento de entrenamientos con arquitectura optimizada.
-- 🤝 **[Multa4U (Colaboración)](https://github.com/FerminBlancoRamirez/URL-DEL-REPO-MULTA4U):** Colaboración en el desarrollo de plataforma para la gestión y tramitación de multas .
+- 🤝 **[Multa4U (Colaboración)](https://github.com/alvarovillaverde/multa4u):** Colaboración en el desarrollo de plataforma para la gestión y tramitación de multas .
 </details>
 
 <details open>
 <summary>🌐 <b>Desarrollo Web, APIs y Colaboraciones</b></summary>
 
 - 📅 **[Blog de UFC](https://github.com/FerminBlancoRamirez/mma-blog):** Blog de UFC desarrollado con Astro, React y Tailwind en el que se publicarán las últimas noticias acerca del universo UFC.
-- 🛰️ **[Tracker de Satélites](https://github.com/FerminBlancoRamirez/URL-DEL-REPO-TRACKER):** Software para el seguimiento y monitorización de satélites en tiempo real con demo en pagina web .
+- 🛰️ **[Tracker de Satélites](https://github.com/FerminBlancoRamirez/TrackerDeSatelites.git):** Software para el seguimiento y monitorización de satélites en tiempo real con demo en pagina web .
 </details>
 
 ---
