@@ -47,8 +47,13 @@ Desarrollador enfocado en **aplicaciones móviles y desarrollo de software**. Me
 <div align="center">
 
 [![Android](https://img.shields.io/badge/Android_Studio-000000?style=for-the-badge&logo=android&logoColor=white)](#)
+[![Kotlin](https://img.shields.io/badge/Kotlin-000000?style=for-the-badge&logo=kotlin&logoColor=white)](#)
 [![Java](https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=white)](#)
+[![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=white)](#)
+[![React Native](https://img.shields.io/badge/React_Native-000000?style=for-the-badge&logo=react&logoColor=white)](#)
+[![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=white)](#)
 [![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white)](#)
+[![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white)](#)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-000000?style=for-the-badge&logo=tailwindcss&logoColor=white)](#)
 [![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=white)](#)
 [![SQL](https://img.shields.io/badge/SQL-000000?style=for-the-badge&logo=sqlite&logoColor=white)](#)
@@ -64,15 +69,15 @@ Desarrollador enfocado en **aplicaciones móviles y desarrollo de software**. Me
 <details open>
 <summary>📱 <b>Desarrollo Móvil</b></summary>
 
-* 📱 **[AppGimnasio](https://github.com/FerminBlancoRamirez/AppGimnasio):** Aplicación móvil nativa para la gestión integral y seguimiento de entrenamientos con arquitectura optimizada.
-* 📱 **[CalculadoraBasica](https://github.com/FerminBlancoRamirez/CalculadoraBasica):** Proyecto en Android Studio enfocado en el control preciso de eventos e interfaz de usuario.
+- 📱 **[AppGimnasio](https://github.com/FerminBlancoRamirez/AppGimnasio):** Aplicación móvil nativa para la gestión integral y seguimiento de entrenamientos con arquitectura optimizada.
+- 🤝 **[Multa4U (Colaboración)](https://github.com/FerminBlancoRamirez/URL-DEL-REPO-MULTA4U):** Colaboración en el desarrollo de plataforma para la gestión y tramitación de multas .
 </details>
 
 <details open>
-<summary>🗄️ <b>Backend, Datos y Web</b></summary>
+<summary>🌐 <b>Desarrollo Web, APIs y Colaboraciones</b></summary>
 
-* 🗄️ **[AccesoADatos](https://github.com/FerminBlancoRamirez/AccesoADatos):** Prácticas e implementaciones sobre persistencia, conectores de bases de datos y gestión eficiente de archivos en Java.
-* 📅 **[Blog de UFC](https://github.com/FerminBlancoRamirez/mma-blog):** Blog de UFC desarrollado con Astro, React y Tailwind en el que se publicaran las ultimas noticias acerca del universo UFC.
+- 📅 **[Blog de UFC](https://github.com/FerminBlancoRamirez/mma-blog):** Blog de UFC desarrollado con Astro, React y Tailwind en el que se publicarán las últimas noticias acerca del universo UFC.
+- 🛰️ **[Tracker de Satélites](https://github.com/FerminBlancoRamirez/URL-DEL-REPO-TRACKER):** Software para el seguimiento y monitorización de satélites en tiempo real con demo en pagina web .
 </details>
 
 ---
